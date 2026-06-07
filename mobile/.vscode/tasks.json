@@ -1,0 +1,44 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build APK Debug (testes internos)",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"build",
+				"apk",
+				"--debug",
+				"--dart-define-from-file=config/finora_dev.json"
+			],
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "Build APK Release (testes externos)",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"build",
+				"apk",
+				"--release",
+				"--dart-define-from-file=config/finora_dev.json"
+			],
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "Build App Bundle Release (Play Store)",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"build",
+				"appbundle",
+				"--release",
+				"--dart-define-from-file=config/finora_dev.json"
+			],
+			"group": "build",
+			"problemMatcher": []
+		}
+	]
+}
