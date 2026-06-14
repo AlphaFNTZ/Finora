@@ -9,7 +9,7 @@ Finora é um aplicativo mobile de finanças pessoais construído com **Flutter**
 ## Telas
 
 | Dashboard | Entrada Rápida | Movimentações | Configurações |
-|:---------:|:--------------:|:-------------:|:----------:|--------------:|
+|:---------:|:--------------:|:-------------:|:--------------:|
 | Saldo, resumo mensal e últimas movimentações | Registre uma transação (gastos ou entradas) rapidamente | Lista de registros de gastos e entradas | Backup, exportação e biometria |
 
 ---
